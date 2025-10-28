@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <div class="container">
+      <h1>Age Calculator</h1>
+      <p class="tagline">Discover your exact age in years, months, and days!</p>
+
+      <div class="input-group">
+        <input type="number" id="day" placeholder="DD" min="1" max="31" />
+        <input type="number" id="month" placeholder="MM" min="1" max="12" />
+        <input type="number" id="year" placeholder="YYYY" min="1900" />
+      </div>
+
+      <button id="calcBtn">Calculate Age</button>
+
+      <!-- Updated output field -->
+      <div class="output-container">
+        <input
+          type="text"
+          id="resultBox"
+          readonly
+          placeholder="Your age will appear here..."
+        />
+      </div>
+
+      <footer>www.<span>codealpha.tech</span></footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
